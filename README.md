@@ -1,5 +1,7 @@
 # MJ 宇宙 · 七人随行
 
+**简体中文** · [English](README.en.md)
+
 Windows 桌宠。慢慢移动鼠标，MJ 会跟着走。突然拉开距离，他会趴下追，偶尔还会吐丝荡过来。
 
 **[下载 Windows x64 版](https://github.com/sslbs09/MJCursor/releases/download/v10.0.0/MJCursor-10.zip)**　·　[85 秒视频教程](https://github.com/sslbs09/MJCursor/releases/download/v10.0.0/MJCursor-Tour.mp4)　·　[图文教程](docs/tutorial.md)　·　[自己编译](docs/build.md)
