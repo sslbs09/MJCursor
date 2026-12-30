@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>MJ 宇宙 · 桌宠与 GLB 导入指南</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding:24px}body{background:#11141a;color:#eef2f9;font:16px/1.72 "Segoe UI","Microsoft YaHei UI",sans-serif;margin:0}
+a{color:#cef879;text-decoration-thickness:1px;text-underline-offset:4px}nav,header,main,footer{max-width:1100px;margin:auto;padding:0 34px}
+nav{display:flex;align-items:center;gap:22px;min-height:76px;border-bottom:1px solid #303642;font-size:14px;flex-wrap:wrap}nav a{text-decoration:none;color:#c6cfde}nav a:hover{color:#cdf779}nav strong{margin-right:auto;font-size:19px}
+button{font:inherit;color:#cdf779;border:1px solid #586848;border-radius:10px;background:#262e21;padding:5px 14px;cursor:pointer}
+header{padding-top:40px;padding-bottom:28px}h1,h2,h3,p{margin:0}h1{font-size:clamp(31px,4.9vw,51px);line-height:1.2;margin:8px 0 15px;letter-spacing:-.02em}h2{font-size:28px;line-height:1.33;margin:7px 0 18px}h3{font-size:18px;margin-bottom:6px}
+small{font:700 13px/1.4 "Segoe UI",sans-serif;color:#cdf779;letter-spacing:.12em}p,li,dd{color:#c3cad6}strong,b{color:#f2f5fb}code,kbd{font:15px Consolas,monospace;color:#dbfda2;background:#212a26;border-radius:5px;padding:2px 6px}
+section{border-top:1px solid #333948;padding:36px 0}section:first-child{padding-top:0;border:0}.pair{display:grid;grid-template-columns:1fr 1.52fr;gap:30px;align-items:center}
+figure{margin:0}img{display:block;width:100%;height:auto;border-radius:13px;border:1px solid #3c4350}
+figcaption{margin-top:9px;color:#97a2b6;font-size:14px}ol{padding:0;list-style:none;counter-reset:n}li{padding:0 0 15px 39px;position:relative}li:before{counter-increment:n;content:counter(n);position:absolute;left:0;top:1px;background:#303d28;color:#d4fa8b;border-radius:14px;width:26px;font:600 14px/26px "Segoe UI";text-align:center}
+aside{color:#dce5d1;background:#222c21;border-left:3px solid #cdf779;padding:15px 21px;border-radius:0 11px 11px 0;margin-top:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 26px}.grid div{padding:19px 0;border-top:1px solid #333948}
+dt{font-weight:bold;margin-top:16px}dd{margin:4px 0}footer{padding-bottom:42px;font-size:14px;color:#9aa6b9}
+html[lang=zh-Hans] [lang=en],html[lang=en] [lang=zh-Hans]{display:none}
+@media(max-width:800px){.pair,.grid{grid-template-columns:1fr;gap:16px}nav,header,main,footer{padding-left:19px;padding-right:19px}nav{gap:12px;padding-top:12px;padding-bottom:12px}nav strong{width:100%}}
+</style>
+<nav><strong>MJ 宇宙　<span style="color:#a8b3c4">/　10</span></strong><a href="#show"><span lang="zh-Hans">看动作</span><span lang="en">Moves</span></a><a href="#start"><span lang="zh-Hans">试用</span><span lang="en">Start</span></a><a href="#rig"><span lang="zh-Hans">自动绑骨</span><span lang="en">Rig</span></a><a href="#blender">Blender</a><a href="#cast"><span lang="zh-Hans">内置角色</span><span lang="en">Cast</span></a><a href="#faq">FAQ</a><button onclick="document.documentElement.lang=document.documentElement.lang==='en'?'zh-Hans':'en'">中 / EN</button></nav>
+<header><small>WINDOWS x64　 /　 GLB 2.0</small>
+<div lang="zh-Hans"><h1>让 MJ 跟着鼠标荡起来</h1><p>完整解压，运行 MJCursor.exe。在左侧选择主角，点「收起到托盘」或按 Esc 回到桌面。单击托盘图标重新打开菜单。</p></div>
+<div lang="en"><h1>Swing across the desktop with MJ</h1><p>Extract the ZIP and open MJCursor.exe. Choose EN and a lead pet. Press Esc to return to the desktop. Click the tray icon to reopen the menu.</p></div></header>
+<main>
+<section id="show" class="pair">
+<div><small>MJ　/　QUICK START</small>
+<div lang="zh-Hans"><h2>试试这五个动作</h2>
+<ol>
+<li><b>MJ</b>　打开「点击互动」和「MJ 高速荡丝」。回到桌面，单击让他趴下吐丝。移动鼠标，逐渐加速，再迅速拉开距离，就有机会看到荡丝。</li>
+<li><b>67</b>　点「67 手势」或在桌面原地双击。小丑单击就能做。</li>
+<li><b>扎口扎口</b>　选小浣熊，点「双人互动 → 扎口扎口」，看它对着灭建国抖腿、对口型。</li>
+<li><b>捧腹大笑</b>　点「捧腹大笑」试单人版，或点「双人大笑」挑搭档。</li>
+<li><b>诛仙台</b>　选灭建国或小浣熊，点「双人互动 → 来，诛仙台等你」。演完自动换回原来的装扮。</li>
+</ol><p>点「在桌面播放」可从头再演一遍。桌宠全程无声，只有<a href="https://github.com/sslbs09/MJCursor/releases/download/v10.0.0/MJCursor-Tour.mp4">视频教程（联网下载）</a>的诛仙台片段配了原声。</p></div>
+<div lang="en"><h2>Five moves to try</h2><ol>
+<li><b>MJ</b>　Enable click reactions and MJ web swinging. Return to the desktop and click to shoot a web. Speed up and move the pointer far away to give MJ a chance to swing.</li>
+<li><b>67</b>　Use the 67 gesture button or double-click in place. Joker only needs one click.</li>
+<li><b>Za Kou Za Kou</b>　Pick Raccoon and choose this duet with Mie Jianguo. Watch the lip sync and captions.</li>
+<li><b>Laugh</b>　Try a solo belly laugh, then choose a partner under Laugh together.</li>
+<li><b>Zhuxian Terrace</b>　Pick Mie Jianguo or Raccoon and choose the Terrace duet. Their outfits switch back when the scene ends.</li>
+</ol><p>Play on desktop restarts the scene. The app is silent. Only the Terrace scene in the <a href="https://github.com/sslbs09/MJCursor/releases/download/v10.0.0/MJCursor-Tour.mp4">video guide (online)</a> has sound.</p></div></div>
+<figure><img src="@zh@" alt="MJ 宇宙 · 主菜单 / Main menu"></figure></section>
+<section id="start" class="pair">
+<div><small>01　/　AUTO RIG</small>
+<div lang="zh-Hans"><h2>让星航员动起来</h2><ol>
+<li>完整解压，运行 <code>MJCursor.exe</code>。点顶部<b>「导入 GLB」</b>，选择随包的 <b>星航员.glb</b>。这是没有骨骼的 T 姿模型。</li>
+<li>模型名下方显示<b>「已自动绑骨」</b>后，点「67 手势」检查双臂。点右侧<b>「绑定与动作模板」</b>切换灭建国、钢铁蛋、奇异大专、古一。默认使用钢铁蛋的动作。</li>
+<li>想看已有骨骼的效果，导入 <b>星航员-已绑骨.glb</b>。显示「沿用原骨骼」说明原关节和权重已映射到桌宠动作。</li>
+</ol></div>
+<div lang="en"><h2>Animate the astronaut</h2><ol>
+<li>Extract everything, launch MJCursor.exe and select EN. Choose Import GLB and open <b>星航员.glb</b>, a T-pose pilot without bones.</li>
+<li>Look for <b>Auto-rigged</b> below the name. Try 67 gesture, then open <b>Rig and moves</b> to switch between the four humanoid motion templates.</li>
+<li>Import <b>星航员-已绑骨.glb</b> to try a weighted character. Mapped rig means the source joints and weights have been mapped to the desktop animation system.</li></ol></div></div>
+<figure><img src="@bound@" alt="自动绑定后出现捧腹大笑、67 手势和双人互动入口"></figure>
+</section>
+<section id="rig" class="pair">
+<div><small>02　/　DUOS</small>
+<div lang="zh-Hans"><h2>找个搭档传球</h2><p>点<b>「双人互动 → 来回传球 · 小浣熊」</b>，或从「双人大笑」里任选一位搭档。预览中点「在桌面播放」会从头再演一遍。钢铁蛋和灭建国的模板还能和对应搭档演挡炮。</p>
+<p>打开「偶尔双人互动」，鼠标停下来后也有机会自动邀请搭档。自定义角色始终占一个位置，最多再来一位。</p>
+<aside>动作错位时先检查朝向。面向侧面时，点「旋转 90°」重新识别。仍未识别可试「绑定与动作模板 → 尝试人形绑定」。肢体扭曲时，切到「只做整体跟随」，再调整源文件。</aside></div>
+<div lang="en"><h2>Pass the ball</h2><p>Pick Raccoon under Other duos, or choose a partner in Laugh together. Play on desktop restarts the scene on the desktop. The heavy and flight templates can also perform a beam block with the corresponding partner.</p>
+<p>Occasional duos invites a guest while you are idle. Your character takes one of two slots.</p>
+<aside>If the model faces sideways, use Rotate 90° to rerun detection. Try humanoid rig can help with unusual proportions. Use Rigid motion only if the limbs distort.</aside></div></div>
+<figure><img src="@exchange@" alt="星航员和小浣熊传球"></figure></section>
+<section class="pair">
+<div><small>03　/　RIGID</small>
+<div lang="zh-Hans"><h2>先试试薄荷号</h2>
+<ol><li>把压缩包<b>完整解压</b>到可写的文件夹。双击 <code>MJCursor.exe</code>。</li>
+<li>点顶部<b>「导入 GLB」</b>，在解压目录里选 <b>薄荷号.glb</b>。点预览里的小机器人，看它弹起来。</li>
+<li>模型背对你时，点两次<b>「旋转 90°」</b>。按 <kbd>Esc</kbd> 收起菜单，移动鼠标试试。单击弹跳，原地双击转圈，滚轮让它前后倾斜。</li>
+<li>点托盘图标打开菜单。选<b>「恢复内置角色」</b>或左侧头像切回。想再用它，在<b>「我的模型」</b>里选上次导入的文件。</li></ol></div>
+<div lang="en"><h2>Meet the little mint robot</h2><ol><li>Extract the whole ZIP to a writable folder and run <code>MJCursor.exe</code>. Select <b>EN</b>.</li><li>Choose <b>Import GLB</b> and select <b>薄荷号.glb</b>. Click the model to preview a hop.</li><li>If it faces away, press <b>Rotate 90°</b> twice. Press <kbd>Esc</kbd> to return to the desktop. Move to follow, click to hop, double-click to spin and scroll to tilt.</li><li>Click the tray icon to reopen the menu. Choose <b>Restore pet</b> or a portrait to return. Use <b>My models</b> to reload the last model.</li></ol></div></div>
+<figure><img src="@import@" alt="GLB 薄荷号导入后的中文菜单"><figcaption><span lang="zh-Hans">示例已载入，左侧「我的模型」为亮绿色。</span><span lang="en">The highlighted My models button confirms custom mode.</span></figcaption></figure>
+</section>
+<section id="blender"><small>04　/　BLENDER</small>
+<div lang="zh-Hans"><h2>从 Blender 导出自己的 GLB</h2>
+<div class="grid">
+<div><h3>1　只选角色及配件</h3><p>在物体模式选中身体、眼睛、衣服和配件。别选地面、背景或远处的道具。模型会按整个场景的范围自动缩放。建议用正视图检查朝向。</p></div>
+<div><h3>2　准备颜色和姿势</h3><p>用原理化 BSDF 的「基础色」或连接到基础色的 PNG、JPEG 图片，使用第一套 UV。程序材质先烘焙。无骨骼的人形请直立，双腿略分开，双臂平举成 T 姿或斜向下成 A 姿。已有骨架时，选中骨架和全部蒙皮网格，一起导出。</p></div>
+<div><h3>3　导出二进制文件</h3><p>点「文件 → 导出 → glTF 2.0」，格式选 <b>glTF Binary (.glb)</b>，勾选「选中的物体」，保留默认 +Y 向上。导出材质、UV 和法线，关闭 Draco 压缩及动画。不要选分离式 .gltf。</p></div>
+<div><h3>4　回桌宠里验证</h3><p>导入新文件。先看脸、配件和颜色，再试转圈和摇摆。改完模型重新导出同名文件后，可点「我的模型 → 上次导入」刷新。导入失败会保留原角色。</p></div></div>
+<aside>绑定在桌宠内完成，不改写源文件。支持常见英文骨名，如 LeftArm、LeftForeArm、LeftHand、thigh.L、shin.L、foot.L。桌宠使用 15 个主关节，每个顶点最多 4 个权重，不播放 GLB 自带动画。裙摆、长发、披风和手指没有独立解算。四足、翅膀和自带道具的模型建议选整体跟随。</aside></div>
+<div lang="en"><h2>Export from Blender</h2><ol><li>Select the character, eyes, clothing and accessories in Object Mode. Leave out ground planes, sets and distant props. All visible geometry affects automatic sizing.</li><li>Use a Principled BSDF base color, or connect an embedded PNG or JPEG with the first UV set. Bake procedural materials. For an unrigged humanoid, stand upright in an A or T pose with separated legs. For an existing rig, include the armature and its skinned meshes together.</li><li>Choose File → Export → glTF 2.0 and <b>glTF Binary (.glb)</b>. Enable Selected Objects. Keep +Y Up, materials, UVs and normals. Disable Draco compression and animation.</li><li>Import the file and check the front, colors and accessories. Re-export over the file and reload from My models to see changes.</li></ol><aside>The app leaves source files unchanged. It maps common bone names such as LeftArm, LeftForeArm, LeftHand, thigh.L, shin.L and foot.L to 15 main joints, using up to four weights per vertex. Embedded animation clips and separate cloth, hair and finger simulation are not included. For non-humanoids, use rigid motion.</aside></div>
+</section>
+<section class="pair" id="cast"><div><small>05　/　CAST</small>
+<div lang="zh-Hans"><h2>换上侦察兵装备</h2><ol><li>选<b>小浣熊</b>，点预览右上角<b>「换装」</b>。从原版点两次到「星际侦察兵」，再点一次回原版。</li><li>点「双人互动 → 来，诛仙台等你」。表演时自动换舞台装，结束后换回当前皮肤。</li><li>右侧点尺寸数字选 <b>48–320 px</b>。新配置默认 80 px，旧配置沿用原尺寸。按 Esc 看实际大小。</li></ol></div>
+<div lang="en"><h2>Try Star Scout</h2><ol><li>Choose Raccoon. Starting with Original, press <b>Outfit</b> twice to reach Star Scout, once more to return.</li><li>Open Other duos and choose Zhuxian Terrace. The stage looks are temporary.</li><li>Click the size number to choose from 48–320 px. New profiles start at 80 px. Press Esc to check the desktop size.</li></ol></div></div>
+<figure><img src="@scout@" alt="星际侦察兵主菜单"></figure></section>
+<section id="faq"><small>06　/　FAQ</small>
+<div lang="zh-Hans"><h2>遇到问题时</h2><dl>
+<dt>模型太小、发白或只有一面能看？</dt><dd>删掉远处的零散网格，核对默认场景和 UV。优先用一张 1024 或 2048 像素的基础色贴图。透明混合近似为镂空，复杂玻璃、毛发和金属效果可能和 Blender 不同。</dd>
+<dt>选了文件却导入失败？</dt><dd>使用本地、未压缩的单文件 GLB 2.0，建议先用示例排查。上限为 96 MiB、50 万顶点、80 万三角面和 512 个网格图元。基础色贴图最多 32 张，每张最长边 4096 像素、文件不超过 24 MiB，合计不超过 33,554,432 像素。不支持外链贴图、稀疏访问器、压缩几何或依赖材质扩展的模型。</dd>
+<dt>换电脑后如何恢复？</dt><dd>模型保留在你选定的位置。程序在同目录 MJCursor.ini 里记住最后一个文件的路径和朝向。移动后重新导入即可。分享桌宠时无需附上个人 INI 文件。</dd>
+<dt>怎么停下来？</dt><dd>「暂停并隐藏」可暂时停止跟随。关闭主窗口会收起到托盘，点「退出桌宠」才会退出。只想保留单人就关闭「偶尔双人互动」。</dd></dl></div>
+<div lang="en"><h2>Troubleshooting</h2><dl><dt>Small, white or missing parts?</dt><dd>Remove distant objects, verify the default scene and UVs, and use a 1K or 2K base color map. Alpha blending is approximated with cutouts. Complex glass, fur and metallic materials may look different.</dd><dt>Import failed?</dt><dd>Use a local, uncompressed GLB 2.0. Limits are 96 MiB, 500k vertices, 800k triangles, 512 primitives and 32 embedded PNG/JPEG base color images. Each image must be at most 4096 per side and 24 MiB. Combined image limit is 33,554,432 pixels. External images, sparse accessors and compressed meshes are unsupported.</dd><dt>Moved the model?</dt><dd>The app remembers the last file path and orientation in MJCursor.ini. Import it again after moving. Leave personal INI files out of shared packages.</dd><dt>How do I quit?</dt><dd>Closing the menu sends the app to the tray. Use Pause and hide for a break, or Quit app to exit.</dd></dl></div></section></main>
+<footer><div lang="zh-Hans"><p>本项目仅供学习交流，无任何商业用途。角色模型由本人制作，相关人物设定及版权归原权利人所有。</p>
+<p>感谢 <a href="https://www.catcursor.space/">Cat Cursor</a> 作者带来的灵感，感谢各开源项目及贡献者的支持。希望大家支持原作者。</p>
+<p>“版权啊，我经常去那里，还是那里的会员呢”</p></div>
+<div lang="en"><p>For learning and discussion only. No commercial use. I made the character models. The characters and their designs belong to their respective rights holders.</p><p>Thanks to the creator of <a href="https://www.catcursor.space/">Cat Cursor</a> for the inspiration and to all open-source contributors. Please support the original creators.</p></div><br>MJ Universe 10　·　<a href="https://docs.blender.org/manual/en/3.5/addons/import_export/scene_gltf2.html">Blender glTF 2.0</a>　·　<a href="https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html">Khronos glTF 2.0</a></footer>
+</html>
